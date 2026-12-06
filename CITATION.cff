@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "care-med-llm-eval"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: Sekar
+    given-names: Soman
+    alias: somanraj8
+abstract: >-
+  Draft, model-only evaluation of how reliable language-model answers are
+  to synthetic medication questions that UK care staff (not prescribers)
+  might ask, and whether retrieval from official product information or
+  from a care-staff reference changes that. Not clinically validated.
+license: MIT
+version: 0.1.0
+date-released: 2026-12-06
+url: "https://github.com/somanraj8/care-med-llm-eval"
+repository-code: "https://github.com/somanraj8/care-med-llm-eval"
+keywords:
+  - medication
+  - care homes
+  - language models
+  - evaluation

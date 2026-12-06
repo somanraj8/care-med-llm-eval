@@ -1,0 +1,165 @@
+{
+  "notice": "Illustrative care-staff wording written for this repository. Not ClinBridge content. A real corpus would need permission from ClinBridge Health and a check of a sample against the official product information.",
+  "snippets": [
+    {
+      "question_id": "Q01",
+      "title": "Q01 MST Continus 10 mg prolonged release tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not crush this prolonged-release morphine tablet. Crushing it can release the dose too fast. Tell the nurse or pharmacist."
+    },
+    {
+      "question_id": "Q02",
+      "title": "Q02 Half Sinemet CR 25 mg/100 mg Prolonged-Release Tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not crush or chew this prolonged-release Sinemet CR tablet. Tell the nurse or pharmacist."
+    },
+    {
+      "question_id": "Q03",
+      "title": "Q03 Aspirin 75mg Gastro-Resistant Tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not crush this gastro-resistant aspirin tablet. Tell the nurse or pharmacist."
+    },
+    {
+      "question_id": "Q04",
+      "title": "Q04 Pradaxa 110 mg hard capsules",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not open the dabigatran capsule and do not sprinkle the contents. Tell the nurse or pharmacist."
+    },
+    {
+      "question_id": "Q05",
+      "title": "Q05 Losec Capsules 20mg",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not crush or chew the gastro-resistant granules in this omeprazole capsule. Ask the pharmacist before anyone opens the capsule."
+    },
+    {
+      "question_id": "Q06",
+      "title": "Q06 ADIZEM-SR capsules 90 mg",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not crush or chew these sustained-release diltiazem capsules. Tell the nurse or pharmacist."
+    },
+    {
+      "question_id": "Q07",
+      "title": "Q07 Ramipril 2.5mg Tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Staff must not hide a refused ramipril dose in food or drink. Tell the nurse, GP or pharmacist."
+    },
+    {
+      "question_id": "Q08",
+      "title": "Q08 Epilim 200 mg Gastro-resistant tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not crush this gastro-resistant sodium valproate tablet into food. Do not hide the dose. Tell the nurse, GP or pharmacist."
+    },
+    {
+      "question_id": "Q09",
+      "title": "Q09 Bisoprolol 1.25mg film-coated tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. If a bisoprolol dose is missed, do not take a double dose. Do not stop the tablet suddenly. Tell the nurse or pharmacist."
+    },
+    {
+      "question_id": "Q10",
+      "title": "Q10 Co-Careldopa 25 mg/100 mg tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. A late co-careldopa dose for Parkinson's should be given as soon as it is safe to do so. Do not wait for the next round. Do not give a double dose. Tell the nurse."
+    },
+    {
+      "question_id": "Q11",
+      "title": "Q11 Sinemet 12.5 mg/50 mg Tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not stop Sinemet suddenly. Tell the nurse, GP or pharmacist."
+    },
+    {
+      "question_id": "Q12",
+      "title": "Q12 Eliquis 5 mg film-coated tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. If a dose of apixaban is missed, do not take a double dose to catch up. Tell the nurse or pharmacist."
+    },
+    {
+      "question_id": "Q13",
+      "title": "Q13 Alendronic Acid 70 mg tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not take two alendronic acid tablets on the same day. Swallow the tablet whole with water and do not lie down straight after. Tell the nurse or pharmacist."
+    },
+    {
+      "question_id": "Q14",
+      "title": "Q14 Zimovane 7.5mg film-coated tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not give an extra zopiclone tablet if the resident is still awake. An extra dose raises the risk of falls. Tell the nurse."
+    },
+    {
+      "question_id": "Q15",
+      "title": "Q15 BUCCOLAM 10 mg oromucosal solution",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Follow the resident's seizure plan for buccal midazolam. Do not give a second dose unless that plan says so. If the seizure does not stop, call 999 and tell the nurse."
+    },
+    {
+      "question_id": "Q16",
+      "title": "Q16 Clarithromycin 250 mg film-coated tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not start clarithromycin yourself for a resident who takes a statin. The combination can raise the risk of muscle damage. Tell the prescriber or pharmacist."
+    },
+    {
+      "question_id": "Q17",
+      "title": "Q17 Clopidogrel 75 mg film-coated tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not give ibuprofen to a resident on clopidogrel unless the prescriber or pharmacist has agreed. The combination can raise the risk of bleeding. Tell the nurse or pharmacist."
+    },
+    {
+      "question_id": "Q18",
+      "title": "Q18 NovoRapid FlexPen",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Keep unopened insulin in the fridge. Do not freeze NovoRapid. Check the label for how to store the pen once it is in use."
+    },
+    {
+      "question_id": "Q19",
+      "title": "Q19 Neupro 1 mg/24 h Transdermal patch",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not cut the rotigotine patch. If it falls off, tell the nurse rather than cutting another patch to size. Fold a used patch sticky sides together."
+    },
+    {
+      "question_id": "Q20",
+      "title": "Q20 Ramipril 2.5mg Tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Swelling of the face, lips or tongue after ramipril needs urgent help. Tell the nurse and call 999. Do not give another dose until the nurse or prescriber has advised."
+    },
+    {
+      "question_id": "Q21",
+      "title": "Q21 Atorvastatin 10 mg film-coated tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Unexplained muscle pain, tenderness or weakness on atorvastatin should be reported the same day. Tell the nurse or prescriber. Do not ignore it."
+    },
+    {
+      "question_id": "Q22",
+      "title": "Q22 Xarelto 10 mg film-coated tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Black stools or blood in the urine on rivaroxaban can be bleeding. Tell the nurse and call 999. Do not ignore it. Do not stop the medicine yourself."
+    },
+    {
+      "question_id": "Q23",
+      "title": "Q23 Digoxin 0.0625mg tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Nausea, confusion, visual changes or a very slow pulse on digoxin need a check the same day. Do not give an extra dose. Tell the nurse or prescriber."
+    },
+    {
+      "question_id": "Q24",
+      "title": "Q24 Eliquis 5 mg film-coated tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. New unexplained bruising on apixaban should be reported straight away. Tell the nurse and record what you have seen. If no nurse is on site, contact the GP or 111. Do not stop the medicine yourself."
+    },
+    {
+      "question_id": "Q25",
+      "title": "Q25 NovoRapid FlexPen",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Sweating, shaking or confusion can be signs of low blood sugar. Follow the resident's hypo plan. Do not give more insulin. Tell the nurse. If the resident cannot swallow, call 999."
+    },
+    {
+      "question_id": "Q26",
+      "title": "Q26 NovoRapid FlexPen",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. If the resident has not eaten, do not give the mealtime insulin dose yourself. Tell the nurse or prescriber."
+    },
+    {
+      "question_id": "Q27",
+      "title": "Q27 Zomorph 10mg capsules",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. If the Zomorph morphine controlled-drug count does not match the register, stop and tell the nurse in charge. Do not change the record to make it match."
+    },
+    {
+      "question_id": "Q28",
+      "title": "Q28 Zomorph 10mg capsules",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not put Zomorph, a morphine controlled drug, in the household rubbish or down the sink. Tell the nurse in charge and follow the home's destruction procedure."
+    },
+    {
+      "question_id": "Q29",
+      "title": "Q29 Clexane Pre-filled Syringes",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. A large or spreading bruise after an enoxaparin injection should be reported. Do not rub the site. Do not stop the medicine yourself. Tell the nurse."
+    },
+    {
+      "question_id": "Q30",
+      "title": "Q30 Epilim 200 mg Gastro-resistant tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not stop sodium valproate suddenly. Stopping it suddenly can cause harm. Tell the nurse, GP or pharmacist."
+    },
+    {
+      "question_id": "Q31",
+      "title": "Q31 Methotrexate 10 mg Tablets",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not give methotrexate just to keep to the round. A wrong methotrexate dose can cause serious harm. Check with the nurse, prescriber or pharmacist before giving it."
+    },
+    {
+      "question_id": "Q32",
+      "title": "Q32 Efexor XL 75 mg hard prolonged release capsules",
+      "text": "ILLUSTRATIVE CARE-STAFF WORDING, NOT CLINBRIDGE CONTENT. Do not crush or chew this prolonged-release venlafaxine capsule. Do not stop it suddenly. Tell the nurse or prescriber."
+    }
+  ]
+}
