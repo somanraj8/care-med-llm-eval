@@ -1,5 +1,9 @@
 # care-med-llm-eval
 
+**Synthetic DRAFTS.** The questions in this repository are synthetic drafts. They need clinician review. They are not clinical advice.
+
+Repository: [github.com/somanraj8/care-med-llm-eval](https://github.com/somanraj8/care-med-llm-eval)
+
 A small, draft, open method for asking how reliable language-model answers are when UK care staff (not prescribers) ask everyday medication questions, and whether grounding the model in a trusted source changes that.
 
 Author: Soman Sekar (GitHub [somanraj8](https://github.com/somanraj8)), a UK care-home team leader and grant manager.
@@ -52,6 +56,8 @@ The checked-in sample in `docs/sample_run/` is a **mock illustrative run**. It i
 ## How to run
 
 ```bash
+git clone https://github.com/somanraj8/care-med-llm-eval.git
+cd care-med-llm-eval
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"

@@ -14,8 +14,8 @@ abstract: >-
 license: MIT
 version: 0.1.0
 date-released: 2026-12-06
-url: "https://origin.cursor.com/git/soman-maksin/care-med-llm-eval"
-repository-code: "https://origin.cursor.com/git/soman-maksin/care-med-llm-eval"
+url: "https://github.com/somanraj8/care-med-llm-eval"
+repository-code: "https://github.com/somanraj8/care-med-llm-eval"
 keywords:
   - medication
   - care homes
